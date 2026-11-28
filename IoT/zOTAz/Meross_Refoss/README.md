@@ -15,6 +15,7 @@
 | [msh300-un-v2-rc0117.bin](msh300-un-v2-rc0117.bin) | MSH300 | UN | V2 | rc0117 | MT7682 | 4.6.2 | [APK: meross 2.2.0](https://pool.apk.aptoide.com/appupdater/com-meross-meross-326-75421892-d3bf0e130179d5cfda0fd06fbdd2c7e8.apk) |
 | [msh300-un-v4-rc0114.bin](msh300-un-v4-rc0114.bin) | MSH300 | UN | V4 | rc0114 | MT7686 | 4.7.1 | [APK: meross 2.2.0](https://pool.apk.aptoide.com/appupdater/com-meross-meross-326-75421892-d3bf0e130179d5cfda0fd06fbdd2c7e8.apk) |
 | [0c2f666f4e4fc51b8bca9eec728ea459.bin](0c2f666f4e4fc51b8bca9eec728ea459.bin) | MSH300HK | UN | — | 5.5.52 | MT7686 | 4.12.1 | [Download](http://bucket-meross-static.meross.com/staticfile/firmware/2026/03/16/0c2f666f4e4fc51b8bca9eec728ea459.bin) |
+| [8349424.bin](8349424.bin) | MSH300HK | — | — | 4.5.23 | MT7686 | 4.12.1 | [Download](https://static-file.meross.com/staticfile/1668419787351/8349424.bin) |
 | [msl120-us-v2-rc0112.bin](msl120-us-v2-rc0112.bin) | MSL120 | US | V2 | rc0112 | MT7682 | 4.6.2 | [APK: meross 2.2.0](https://pool.apk.aptoide.com/appupdater/com-meross-meross-326-75421892-d3bf0e130179d5cfda0fd06fbdd2c7e8.apk) |
 | [7187463.bin](7187463.bin) | MSL120D | EU | — | 2.1.5 | MT7682 | 4.6.2 | [Download](http://static-file.meross.com/staticfile/1663559510463/7187463.bin) |
 | [msl120d-eu-v4-rc0108.bin](msl120d-eu-v4-rc0108.bin) | MSL120D | EU | V4 | rc0108 | MT7686 | 4.11.0 | [APK: ehome 3.17.0](https://d.apkpure.net/b/XAPK/com.meross.ehome?versionCode=701&nc=arm64-v8a&sv=23) |
