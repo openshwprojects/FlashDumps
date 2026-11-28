@@ -2,7 +2,7 @@
 
 This collection contains firmware reported for Tuya channel 0 (Main Module). The channel identifies the component, not its chipset.
 
-1122 unique cached payloads are listed below. Tuya JSON release notes are available for 1037 offering rows; 154 captured responses supplied no description. 215 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
+1123 unique cached payloads are listed below. Tuya JSON release notes are available for 1038 offering rows; 154 captured responses supplied no description. 215 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
 
 The product key and version belong to the individual offering. A payload may serve multiple products; identical bytes are stored once. Original download filenames and hash mappings are retained in the private catalogue. Channel-0 files retain their original Tuya download filenames. Device/model and platform/MCU information is retained in separate columns.
 
@@ -10,6 +10,7 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 
 | File | Device / model | Platform / MCU | Product key | Version | OTA changelog | Original Tuya URL |
 |---|---|---|---|---:|---|---|
+| [`1591947854-cuco_sw5_rf915_ug_1.0.3.bin`](1591947854-cuco_sw5_rf915_ug_1.0.3.bin) | CUCO SW5 RF915 smart switch (firmware project; retail model unconfirmed) | Espressif ESP8266 | `tbgluq67bu29bz6b` | `1.0.3` | app update | <https://images.tuyaeu.com/smart/firmware/upgrade/202006/1591947854-cuco_sw5_rf915_ug_1.0.3.bin> |
 | [`16861232407cf34f8b92d.bin`](16861232407cf34f8b92d.bin) | Sencor SRV9150WH robotic vacuum | Allwinner sunxi Linux + STM32 firmware bundle; exact chips unconfirmed | `olvy6ivu6bsveu3g` | `6.10.23` | Fixed known bug | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1613996446812tbll/16861232407cf34f8b92d.bin> |
 | [`1789696026856234fac34.bin`](1789696026856234fac34.bin) | Sencor SRV9690WH | Unclassified chipset (ldrobot SCV container) | `tue8v6eb4igjqgqx` | `2.2.43` | Ensure the robot is on the charging dock and has a battery level above 30% during the upgrade; otherwise, the upgrade will fail. | <https://images.tuyaeu.com/smart/firmware/acc/ay1534681176370JSCKe/1789696026856234fac34.bin> |
 | [`1768274929bf7ecadb4b6.img`](1768274929bf7ecadb4b6.img) | Sencor SRV9790BK-EUE3 | Unclassified chipset (opaque IMG package) | `uzksavlpmx8tamqw` | `2.3.5` | * Improve user experience<br>* Optimizes some known bugs | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1564712722778tdfas/1768274929bf7ecadb4b6.img> |
