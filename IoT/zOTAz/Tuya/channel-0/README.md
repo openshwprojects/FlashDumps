@@ -2,7 +2,7 @@
 
 This collection contains firmware reported for Tuya channel 0 (Main Module). The channel identifies the component, not its chipset.
 
-1123 unique cached payloads are listed below. Tuya JSON release notes are available for 1038 offering rows; 154 captured responses supplied no description. 215 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
+1126 unique cached payloads are listed below. Tuya JSON release notes are available for 1041 offering rows; 154 captured responses supplied no description. 215 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
 
 The product key and version belong to the individual offering. A payload may serve multiple products; identical bytes are stored once. Original download filenames and hash mappings are retained in the private catalogue. Channel-0 files retain their original Tuya download filenames. Device/model and platform/MCU information is retained in separate columns.
 
@@ -10,6 +10,7 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 
 | File | Device / model | Platform / MCU | Product key | Version | OTA changelog | Original Tuya URL |
 |---|---|---|---|---:|---|---|
+| [`1703638153490cb39081f.bin`](1703638153490cb39081f.bin) | Lphianx Smart Curtain 540 LEDs | Beken BK7231T (device module reported by contributor) | `2e73br5f97xttrol` | `3.1.0` | Support uploading image when DIY<br>Support Group for Extend | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1488250737181CTA8y/1703638153490cb39081f.bin> |
 | [`1591947854-cuco_sw5_rf915_ug_1.0.3.bin`](1591947854-cuco_sw5_rf915_ug_1.0.3.bin) | CUCO SW5 RF915 smart switch (firmware project; retail model unconfirmed) | Espressif ESP8266 | `tbgluq67bu29bz6b` | `1.0.3` | app update | <https://images.tuyaeu.com/smart/firmware/upgrade/202006/1591947854-cuco_sw5_rf915_ug_1.0.3.bin> |
 | [`16861232407cf34f8b92d.bin`](16861232407cf34f8b92d.bin) | Sencor SRV9150WH robotic vacuum | Allwinner sunxi Linux + STM32 firmware bundle; exact chips unconfirmed | `olvy6ivu6bsveu3g` | `6.10.23` | Fixed known bug | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1613996446812tbll/16861232407cf34f8b92d.bin> |
 | [`1789696026856234fac34.bin`](1789696026856234fac34.bin) | Sencor SRV9690WH | Unclassified chipset (ldrobot SCV container) | `tue8v6eb4igjqgqx` | `2.2.43` | Ensure the robot is on the charging dock and has a battery level above 30% during the upgrade; otherwise, the upgrade will fail. | <https://images.tuyaeu.com/smart/firmware/acc/ay1534681176370JSCKe/1789696026856234fac34.bin> |
@@ -937,6 +938,7 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 | [`1760340930d3aaf9340b7.bin`](1760340930d3aaf9340b7.bin) | WiFi Plug EU standard16A | BK7231N | `dl7nspvmzj5rko71` | `1.1.3` | 1.1.3 | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1613720723966IkJE/1760340930d3aaf9340b7.bin> |
 | [`1792936916cba571d592e.bin`](1792936916cba571d592e.bin) | Drip Irrigation 8ch | ESP32 | `0uo7msdnt2yn1lgp` | `1.1.9` | Plant catalog plants.ini | <https://images.tuyaeu.com/smart/firmware/acc/bay1791561490992Cgny/1792936916cba571d592e.bin> |
 | [`17240360596fdedf56e1d.tar.gz`](17240360596fdedf56e1d.tar.gz) | Lefant M1 | Ingenic X2600 | `xlljfbbnf5yjit6k` | `1.8.36` | 1.8.36 | <https://images.tuyaeu.com/smart/firmware/upgrade/bay16074806709595RO4/17240360596fdedf56e1d.tar.gz> |
+| [`178235954562563b91319.tar.gz`](178235954562563b91319.tar.gz) | Lefant M210 Pro Omni robot vacuum | Ingenic X2600 (MIPS Linux) + RTL8733BS | `hxdvaapu71v6ocas` | `1.11.191` | Version Update:<br>1. Optimization of sweeping robot functions. | <https://images.tuyaeu.com/smart/firmware/upgrade/bay16074806709595RO4/178235954562563b91319.tar.gz> |
 | [`178764423344e0863e0ee.bin`](178764423344e0863e0ee.bin) | PC473-Airedale | BK7231N | `xr5kjdxfxavku0gb` | `1.1.3` | Debugging | <https://images.tuyaeu.com/smart/firmware/upgrade/bay15916030109112qja/178764423344e0863e0ee.bin> |
 | [`17394271819a0a42b4886.bin`](17394271819a0a42b4886.bin) | Door Alarm Sensor | BK7231N | `ospvm2npprrwg5nx` | `2.2.0` | updata | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1635649659977oAWd/17394271819a0a42b4886.bin> |
 | [`1585898483-rtlam_zigbee_gw_ug_1.1.12.bin`](1585898483-rtlam_zigbee_gw_ug_1.1.12.bin) | Wireless Smart Zigbee Gateway (TYGWZW-01) | RTL8711AM | `ktgepgn2gsde2jzw` | `1.1.12` |  | <https://images.tuyaeu.com/smart/firmware/upgrade/202004/1585898483-rtlam_zigbee_gw_ug_1.1.12.bin> |
@@ -1418,3 +1420,4 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 | [`172119857176074bd1f38.bin`](172119857176074bd1f38.bin) | Valve Controller WT100 | XR806; full image; release notes from matching delta response | `jbgpnksjxnlpdf9b` | `1.0.4` | Update SDK to optimize power consumption | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1547209623516pqlXf/172119857176074bd1f38.bin> |
 | [`178455339886425add027.bin`](178455339886425add027.bin) | Not identified | ln882h | `f3hj49ccab7praz6` | `1.5.12` | fix | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1782545409146GCke/178455339886425add027.bin> |
 | [`1626079979a2c2d8a234c.bin`](1626079979a2c2d8a234c.bin) | Tuya 702JBU | Ingenic T21 | `pftcuvcum7mqidfi` | `20.01.22` | Normal upgrade | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1581905408571hble/1626079979a2c2d8a234c.bin> |
+| [`1786175965b3ddaa302ad.bin`](1786175965b3ddaa302ad.bin) | Aurora floor lamp | Unclassified chipset | `yivl1cgcemaj5czl` | `0.0.38` | Modify the countdown light reminder, countdown function. | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1619086147496x4lS/1786175965b3ddaa302ad.bin> |

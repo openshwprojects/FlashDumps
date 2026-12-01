@@ -2,7 +2,7 @@
 
 This collection contains firmware reported for Tuya channel 1 (Bluetooth Module). The channel identifies the component, not its chipset.
 
-131 unique cached payloads are listed below. Tuya JSON release notes are available for 131 offering rows; 15 captured responses supplied no description. 0 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
+132 unique cached payloads are listed below. Tuya JSON release notes are available for 132 offering rows; 15 captured responses supplied no description. 0 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
 
 The product key and version belong to the individual offering. A payload may serve multiple products; identical bytes are stored once. Original download filenames and hash mappings are retained in the private catalogue. Original Tuya download filenames are used; device/model and platform/MCU descriptions are retained separately.
 
@@ -10,6 +10,7 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 
 | File | Device / model | Platform / MCU | Product key | Version | OTA changelog | Original Tuya URL |
 |---|---|---|---|---:|---|---|
+| [`176595837038aab48b31e.bin`](176595837038aab48b31e.bin) | Orion Grid Connect DL026HA fingerprint door lock | chipset unclassified; build marker `MLEL605-REL9-202` | `yjzyyfqc` | `2.5` | Performance Improvements | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1636593999035Y73C/176595837038aab48b31e.bin> |
 | [`1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin`](1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin) | Sencor SBS8002BK personal scales | Beken BK3432 | `gxnf1n1y` | `4.5` | The update fixes Bluetooth connection issues. It is necessary for proper functioning on Apple iPhone 17 series phones. | <https://images.tuyaeu.com/smart/firmware/upgrade/20250930/1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin> |
 | [`1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin`](1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin) | Sencor SBS9002BK / SBS9102BK personal scales | Beken BK3432 | `7yax2fet` | `4.5` | The update fixes Bluetooth connection issues. It is necessary for proper functioning on Apple iPhone 17 series phones. | <https://images.tuyaeu.com/smart/firmware/upgrade/20250930/1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin> |
 | [`1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin`](1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin) | Sencor SBS9002BK / SBS9102BK personal scales | Beken BK3432 | `kz2lwexk` | `4.5` | The update fixes Bluetooth connection issues. It is necessary for proper functioning on Apple iPhone 17 series phones. | <https://images.tuyaeu.com/smart/firmware/upgrade/20250930/1759223308-TUYA_BCI_SHARED_BK3432_USE_32Khz_OTA_4.5.bin> |
