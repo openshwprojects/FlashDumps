@@ -2,7 +2,7 @@
 
 This collection contains firmware reported for Tuya channel 0 (Main Module). The channel identifies the component, not its chipset.
 
-1128 unique cached payloads are listed below. Tuya JSON release notes are available for 1041 offering rows; 154 captured responses supplied no description. 217 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
+1129 unique cached payloads are listed below. Tuya JSON release notes are available for 1042 offering rows; 154 captured responses supplied no description. 217 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
 
 The product key and version belong to the individual offering. A payload may serve multiple products; identical bytes are stored once. Original download filenames and hash mappings are retained in the private catalogue. Channel-0 files retain their original Tuya download filenames. Device/model and platform/MCU information is retained in separate columns.
 
@@ -10,6 +10,7 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 
 | File | Device / model | Platform / MCU | Product key | Version | OTA changelog | Original Tuya URL |
 |---|---|---|---|---:|---|---|
+| [`17619641237bba966ab53.upk`](17619641237bba966ab53.upk) | FurPipi PF05 smart cat feeder | SigmaStar SSC335 (ARM Linux) | `l79xprd4ijk0xuwh` | `1.66.9` | Optimize OSD display time error and improve motion detection accuracy. | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1521004915158Sqi7u/17619641237bba966ab53.upk> |
 | [`1703638153490cb39081f.bin`](1703638153490cb39081f.bin) | Lphianx Smart Curtain 540 LEDs | Beken BK7231T (device module reported by contributor) | `2e73br5f97xttrol` | `3.1.0` | Support uploading image when DIY<br>Support Group for Extend | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1488250737181CTA8y/1703638153490cb39081f.bin> |
 | [`1591947854-cuco_sw5_rf915_ug_1.0.3.bin`](1591947854-cuco_sw5_rf915_ug_1.0.3.bin) | CUCO SW5 RF915 smart switch (firmware project; retail model unconfirmed) | Espressif ESP8266 | `tbgluq67bu29bz6b` | `1.0.3` | app update | <https://images.tuyaeu.com/smart/firmware/upgrade/202006/1591947854-cuco_sw5_rf915_ug_1.0.3.bin> |
 | [`16861232407cf34f8b92d.bin`](16861232407cf34f8b92d.bin) | Sencor SRV9150WH robotic vacuum | Allwinner sunxi Linux + STM32 firmware bundle; exact chips unconfirmed | `olvy6ivu6bsveu3g` | `6.10.23` | Fixed known bug | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1613996446812tbll/16861232407cf34f8b92d.bin> |
