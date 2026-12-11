@@ -2,16 +2,18 @@
 
 This collection contains firmware offered by Tuya as channel 9 (MCU Module/TuyaMCU) updates. This often means a secondary controller, but some products use channel 9 for Linux application packages or other host-processor firmware. The reported channel alone does not identify the physical chip or CPU architecture.
 
-The product key identifies the Tuya product for which the OTA was offered. The listed version is the target OTA version; a current version used to reveal an update is not evidence that the version ever shipped in a retail device.
+The identity column records the key used for the successful Tuya activation. A row marked firmware key was activated with isFK=true; that key alone does not establish a unique retail product. The listed version is the target OTA version; a current version used to reveal an update is not evidence that the version ever shipped in a retail device.
 
-The catalogue currently contains 574 unique OTA payloads across 594 product/version/URL offering records. Release-note text comes from cached Tuya channel-9 JSON where present; 3 superseded entries use text from their matching Tuya update screenshots. Original Tuya CDN URLs were captured for 571 payloads and may stop working independently of the archived files.
+The catalogue currently contains 576 unique OTA payloads across 597 identity/version/URL offering records. Release-note text comes from cached Tuya channel-9 JSON where present; 3 superseded entries use text from their matching Tuya update screenshots. Original Tuya CDN URLs were captured for 573 payloads and may stop working independently of the archived files.
 
 Original Tuya download filenames are used where captured; three historical entries retain their descriptive names because the originals were not recorded. Device/model and platform/MCU descriptions are preserved in separate columns. Changelog wording is retained from Tuya. Matching update screenshots, where available, are in [`images/`](images/).
 
-A single payload may be offered for multiple product keys. The device/model column retains the recorded identification; each row retains the individual offering's key, version, release notes and URL.
+A single payload may be offered for multiple identities. The device/model column retains the recorded identification; each row retains the individual offering's key, version, release notes and URL.
 
-| File | Device / model | Platform / MCU | Product key | Version | OTA changelog | Original Tuya URL |
+| File | Device / model | Platform / MCU | Product / firmware key | Version | OTA changelog | Original Tuya URL |
 |---|---|---|---|---:|---|---|
+| [`15743060544482843425d.bin`](15743060544482843425d.bin) | Device not established; paired using a Brilliant Frontier PIR-light dump | STM32F0-compatible (exact vendor/part unconfirmed) | `keyf7jaa5x3x3skj` (firmware key) | `2.0.0` | 9301/9302 Firmware Upgrade 2.0.0<br>Production version Upgrade | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1505894264472NH5qr/15743060544482843425d.bin> |
+| [`15743060544482843425d.bin`](15743060544482843425d.bin) | Wi-Fi Security Light (Tuya cloud name; model unconfirmed) | STM32F0-compatible (exact vendor/part unconfirmed) | `bcjboggprdmiz8ss` | `2.0.0` | 9301/9302 Firmware Upgrade 2.0.0<br>Production version Upgrade | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1505894264472NH5qr/15743060544482843425d.bin> |
 | [`1791442283680821845c8.bin`](1791442283680821845c8.bin) | WDL-M series device | Cmsemicon BAT32G137 (likely, binary comparison) | `n87cmg0ohxjldxv0` | `1.2.5` | ooo | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1538277052855U5oXO/1791442283680821845c8.bin> |
 | [`1780890517cf235c502f4.bin`](1780890517cf235c502f4.bin) | Beok BOT-R7X-B-WIFI thermostat | CACHIP CA51F253L3 (LQFP64, inferred from firmware) | `n31dxviebtriuqjn` | `1.0.5` | V15-20260608 | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1671175132655mOtP/1780890517cf235c502f4.bin> |
 | [`1739414166021c8753acd.pack`](1739414166021c8753acd.pack) | HONOR CHOICE Robot Cleaner R3 | MCU/platform unclassified (ARF package) | `731gczsu2tfvj0nn` | `0.0.43` | When upgrading, the battery should be > 30% and placed on the charging seat to upgrade in the charging state | <https://images.tuyaeu.com/smart/firmware/upgrade/ay1540862936681L72L3/1739414166021c8753acd.pack> |

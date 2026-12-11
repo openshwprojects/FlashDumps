@@ -2,7 +2,7 @@
 
 This collection contains firmware reported for Tuya channel 0 (Main Module). The channel identifies the component, not its chipset.
 
-1129 unique cached payloads are listed below. Tuya JSON release notes are available for 1042 offering rows; 154 captured responses supplied no description. 217 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
+1130 unique cached payloads are listed below. Tuya JSON release notes are available for 1043 offering rows; 154 captured responses supplied no description. 217 historical URL-list rows have no captured OTA response. Blank changelog cells are intentional; no release notes are inferred from filenames or product descriptions.
 
 The product key and version belong to the individual offering. A payload may serve multiple products; identical bytes are stored once. Original download filenames and hash mappings are retained in the private catalogue. Channel-0 files retain their original Tuya download filenames. Device/model and platform/MCU information is retained in separate columns.
 
@@ -1424,3 +1424,4 @@ Files over 100 MiB are local-only and deliberately have no repository-file link.
 | [`1626079979a2c2d8a234c.bin`](1626079979a2c2d8a234c.bin) | Tuya 702JBU | Ingenic T21 | `pftcuvcum7mqidfi` | `20.01.22` | Normal upgrade | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1581905408571hble/1626079979a2c2d8a234c.bin> |
 | [`1786175965b3ddaa302ad.bin`](1786175965b3ddaa302ad.bin) | Aurora floor lamp | Unclassified chipset | `yivl1cgcemaj5czl` | `0.0.38` | Modify the countdown light reminder, countdown function. | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1619086147496x4lS/1786175965b3ddaa302ad.bin> |
 | [`1794386329-oem_t7_plug_UG_1.0.18.bin`](1794386329-oem_t7_plug_UG_1.0.18.bin) | oem_t7_plug | Beken BK7239N (T7) | Not captured | `1.0.18` |  | <http://s3-us-west-2.amazonaws.com/airtake-public-data/smart/firmware/upgrade/202611/1794386329-oem_t7_plug_UG_1.0.18.bin> |
+| [`17815966765899eb4e94d.bin`](17815966765899eb4e94d.bin) | aosu Video Doorbell Pro V8P | V8P IPC firmware; XRadio XR871 Wi-Fi subsystem; main SoC unconfirmed | `vvkwbwmjuv9vohaj` | `4.76.180` | Firmware version 4.76.180:<br>1.General stability and performance improvement.<br>2.General bug fixes. | <https://images.tuyaeu.com/smart/firmware/upgrade/bay1776064471851WABL/17815966765899eb4e94d.bin> |
